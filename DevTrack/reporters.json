@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Alex Kim",
+    "email": "alex@example.com",
+    "team": "backend"
+  },
+  {
+    "id": 2,
+    "name": "shubhada dahiwal",
+    "email": "shbubhada@example.com",
+    "team": "web"
+  },
+  {
+    "id": 2,
+    "name": "shubhada dahiwal",
+    "email": "shbubhada@example.com",
+    "team": "web"
+  },
+  {
+    "id": 2,
+    "name": "nama",
+    "email": "nama@example.com",
+    "team": "frontend"
+  },
+  {
+    "id": 2,
+    "name": "nama",
+    "email": "nama@example.com",
+    "team": "frontend"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Login button not working on mobile",
+    "description": "Users on iOS 17 cannot tap the login button",
+    "status": "open",
+    "priority": "critical",
+    "reporter_id": 1,
+    "created_at": "2026-04-21 12:25:51.063763"
+  },
+  {
+    "id": 2,
+    "title": "Password reset email not sent",
+    "description": "Users are not receiving reset emails after submitting forgot password form",
+    "status": "open",
+    "priority": "high",
+    "reporter_id": 1,
+    "created_at": "2026-04-21 12:26:49.845945"
+  },
+  {
+    "id": 3,
+    "title": "Dashboard loads slowly",
+    "description": "Dashboard takes more than 10 seconds to load for accounts with large datasets",
+    "status": "in_progress",
+    "priority": "medium",
+    "reporter_id": 1,
+    "created_at": "2026-04-21 12:27:24.734965"
+  },
+  {
+    "id": 4,
+    "title": "Typo in settings page",
+    "description": "The word notification is misspelled in user settings",
+    "status": "resolved",
+    "priority": "low",
+    "reporter_id": 1,
+    "created_at": "2026-04-21 12:27:35.151862"
+  },
+  {
+    "id": 5,
+    "title": "Typo in settings page",
+    "description": "The word notification is misspelled in user settings",
+    "status": "resolved",
+    "priority": "low",
+    "reporter_id": 1,
+    "created_at": "2026-04-21 12:27:41.092476"
+  },
+  {
+    "id": 5,
+    "title": "Typo in settings page",
+    "description": "The word notification is misspelled in user settings",
+    "status": "resolved",
+    "priority": "low",
+    "reporter_id": 5,
+    "created_at": "2026-04-21 12:27:48.576008"
+  }
+]
